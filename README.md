@@ -2,6 +2,16 @@
 
 A Power BI report that helps a retail bank understand who its customers are, how valuable they are, and which customers may leave.
 
+## Report preview
+
+### Customer Value & Segmentation
+![Customer Value and Segmentation dashboard](images/customer_value_segmentation.png)
+
+### Customer Risk & Retention
+![Customer Risk and Retention dashboard](images/customer_risk_retention.png)
+
+The full 4-page report is available as a PDF: [Customer360_Report.pdf](Customer360_Report.pdf)
+
 ## Business problem
 
 A retail bank wants to know who its customers are, how valuable they are, and which customers may leave, so it can protect revenue and plan retention actions.
@@ -60,7 +70,7 @@ Synthetic banking data generated with Python: 500 customers, 810 accounts, 2,000
 
 ## How to open the report
 
-Download `Customer360_Value_Analytics_Banking.pbix` and open it in Power BI Desktop (free for Windows). GitHub cannot preview .pbix files.
+Download `Customer360_Value_Analytics_Banking.pbix` and open it in Power BI Desktop (free for Windows). You can also read the report without Power BI in Customer360_Report.pdf.
 
 ## Tools
 
